@@ -1,3 +1,5 @@
+const p = document.createElement('p');
+p.className = 'c-subheading-4';
 
 function payload()
 {
@@ -7,12 +9,16 @@ function payload()
 
 		const percent = Math.floor((mine*100)/total);
 
-		const p = document.createElement('p');
-		p.className = 'c-subheading-4';
 		p.textContent = percent + '% completado';
 
 		document.querySelector('p[mee-heading="subheading4"]').insertAdjacentElement('afterend', p);
   }, 800)
 }
 
-payload();
+function runWhenVisible() {
+  if (document.visibilityState === 'visible')
+    payload();
+}
+
+document.addEventListener('visibilitychange', runWhenVisible);
+runWhenVisible();
