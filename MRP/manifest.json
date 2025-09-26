@@ -1,0 +1,17 @@
+{
+	"manifest_version": 3,
+	"name": "Microsoft Rewards Percentage",
+	"icons":
+	{
+	"16": "logo.png",
+	"48": "logo.png",
+	"128": "logo.png"
+	},
+	"version": "0.2",
+	"description": "Microsoft Rewards Percentage: Muestra el porcentaje conseguido del objetivo establecido.",
+	"content_scripts": [{
+		"matches": ["https://rewards.bing.com/"],
+		"run_at": "document_start",
+		"js": ["main.js"]
+  	}]
+}
