@@ -7,7 +7,7 @@
 	"48": "logo.png",
 	"128": "logo.png"
 	},
-	"version": "0.2",
+	"version": "1.0",
 	"description": "Microsoft Rewards Percentage: Muestra el porcentaje conseguido del objetivo establecido.",
 	"content_scripts": [{
 		"matches": ["https://rewards.bing.com/"],
